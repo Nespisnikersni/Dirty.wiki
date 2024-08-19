@@ -129,3 +129,81 @@ Special Ability - Can cast spells or perform magical attacks, with unique effect
 A sword crafted from dried roots, lightweight yet strong.<br>
 Properties - Attack damage of 8, attack speed of 1.6.<br>
 Special Ability - Fast attack speed and high damage, with additional effects such as strength.
+
+> **Dried Roots Pickaxe**
+
+![](https://cdn.modrinth.com/data/cached_images/ea835d8aa58043400c581fa7bbf8a138a8a9a0a9.png)
+
+A pickaxe made from dried roots, suitable for mining.<br>
+Properties - Attack damage of 6, attack speed of 1.2.<br>
+Special Ability - Can mine blocks quickly and has a chance to drop extra resources.
+
+> **Dried Roots Axe**
+
+![](https://cdn.modrinth.com/data/cached_images/605354a46e97adbaaaadcf0c877d0e2d8fdcb631.png)
+
+An axe crafted from dried roots, ideal for chopping wood.<br>
+Properties - Attack damage of 9, attack speed of -3.<br>
+Special Ability - High damage and effective for cutting down trees.
+
+> **Dried Roots Armor (Helmet, Chestplate, Leggings, Boots)**
+
+![](https://cdn.modrinth.com/data/cached_images/1a007ebab2f70879fd2023ef6a81b7fc070abfb3.png)
+
+An armor set made from dried roots, providing good protection and unique bonuses.<br>
+Properties - Durability and protection values vary per piece.<br>
+Special Ability - Provides protection and together give speed.
+
+> **Roots Soup**
+
+![](https://cdn.modrinth.com/data/cached_images/66ec8000b26c02a69d8214e4c71fc6a3392a0b4d.png)
+
+A nutritious soup made from roots.<br>
+Properties - Maximum stack count of 16, food component same as rabbit stew.<br>
+Special Ability - Provides significant nourishment and potential temporary buffs.
+
+> **White roots armor (Helmet, Chestplate, Leggings, Boots)**
+
+![](https://i.imgur.com/Ik5gar0.png)
+
+When wearing the full set of White Roots Armor, the player gains two unique abilities: enemies are<br>
+knocked back whenever they attack the wearer, and fall damage is negated. However, each <br>
+of these actions reduces the armor's durability.
+
+> **White roots pickaxe**
+
+![](https://i.imgur.com/EtVVymR.png)
+
+It has three modes: normal mining, 3x3x3 mining, and 5x5 mining.<br>
+These modes can be toggled by pressing shift + RMB.<br>
+The pickaxe also has very high durability.
+
+> **White roots axe**
+
+![](https://i.imgur.com/PBAFRM1.png)
+
+also has a lot of durability but doesn't have the ability yet
+
+> **White roots sword**
+
+![](https://i.imgur.com/zsxcXdE.png)
+
+The White Roots Sword is a powerful weapon that slows down all<br>
+ nearby enemies when right-clicked, making it easier to control<br>
+ crowds and escape tricky situations.
+
+> **Loot box**
+
+![](https://i.imgur.com/aXyVD1N.png)
+
+Can be found in structure chests. When used, it grants a random item.
+
+> **Random potion**
+
+![](https://i.imgur.com/d2VIkNs.png)
+
+This potion grants a random effect when consumed, including effects<br>
+ from other mods. Currently, it cannot be obtained in survival mode.
+
+
+
