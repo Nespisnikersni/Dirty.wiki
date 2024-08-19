@@ -1,0 +1,131 @@
+Welcome to the Dirty wiki!<br>
+### **Items:**
+
+> **Piece of dirt**
+
+![](https://cdn.modrinth.com/data/cached_images/6dc25f5b062ac9d2788979ed729b1f925e6ad6b8.png)
+
+A simple piece of dirt, useful for basic crafting or as a throwable item.<br>
+Special Ability - Can be thrown to deal minor damage.
+
+> **Explosive Dirt**
+
+![](https://cdn.modrinth.com/data/cached_images/0558080405eaab7476cebf9853e2fac4811b6e6f.png)
+
+Dirt infused with explosive properties.<br>
+Special Ability - Can be used to create explosions when thrown, useful for mining or combat situations.
+
+> **Dried Roots**
+
+![](https://cdn.modrinth.com/data/cached_images/200b4a97a1631322f98785983d3a790cfeb514b6.png)
+
+Roots that have been dried and are now durable.<br>
+Special Ability - Used as a crafting ingredient for various items and tools.
+
+> **Living Roots**
+
+![](https://cdn.modrinth.com/data/cached_images/f2b39ef17aacb190e770df8cc8b4376ff811a4db.png)
+
+Roots that are still alive.<br>
+Special Ability - Can be used to craft or enhance items with regenerative properties.
+
+> **Melted Dirt**
+
+![](https://cdn.modrinth.com/data/cached_images/367f12d2f1746ed0b6c17568948686396f118acc.png)
+
+Dirt that has been melted into a semi-liquid state.<br>
+Special Ability - Can be used in crafting.
+
+> **Pile of Dirt**
+
+![](https://cdn.modrinth.com/data/cached_images/ae24de7d61c947fbb7401dc668be58e9294cd0ab.png)
+
+A larger piece of dirt, useful for larger crafting recipes.<br>
+Special Ability - Can be used to craft blocks of dirt or other items that require large quantities of dirt.
+
+> **Biofuel**
+
+![](https://cdn.modrinth.com/data/cached_images/f536b6d8b271ce9d8c16f212e083700dfbb78c16.png)
+
+A renewable energy source made from organic materials.<br>
+Special Ability - Used as fuel in furnaces and other machines, providing an eco-friendly alternative to coal.
+
+> **Netherite Hammer**
+
+![](https://cdn.modrinth.com/data/cached_images/a105c123326373a9d6767fbd7532b99939a2e2de.png)
+
+An extremely durable and powerful hammer made from netherite.<br>
+Special Ability - High durability and effectiveness in mining trees and ores. Can be<br>
+repaired with netherite ingots.
+
+> **Diamond Hammer**
+
+![](https://cdn.modrinth.com/data/cached_images/891e78dbbd412be8ce6d8c34e03acd452ca6e4ea.png)
+
+A powerful hammer made from diamond, used for recipes on the processing table.<br>
+Special Ability - High durability and effectiveness in mining trees and ores
+
+> **Iron Hammer**
+
+![](https://cdn.modrinth.com/data/cached_images/0647751f504456951d91d12a302bd06879e3e0b8.png)
+
+A durable hammer made from iron.<br>
+Special Ability - Effective for mining trees and ores, <br>
+with repair using iron ingots.
+
+> **Golden Hammer**
+
+![](https://cdn.modrinth.com/data/cached_images/25c9c51544519f6fa5035266dc9a684e15006b4a.png)
+
+A hammer made from gold, faster but less durable.<br>
+Special Ability - Fast mining speed but breaks quickly. Can be repaired with gold ingots.
+
+> **Stone Hammer**
+
+![](https://cdn.modrinth.com/data/cached_images/08fa191c47ca62896d11a77d0b029680b84c8034.png)
+
+A sturdy hammer made from stone.<br>
+Special Ability - Reliable for early-game use, repairable with cobblestone or deepslate.
+
+> **Wooden Hammer**
+
+![](https://cdn.modrinth.com/data/cached_images/e2049c1017bc3816259625ffd03355af46e08cd3.png)
+
+A basic hammer made from wood.<br>
+Special Ability - Suitable for early game, repairable with oak planks.
+
+> **Burnt Iron Sheet**
+
+![](https://cdn.modrinth.com/data/cached_images/fd4c1aef553b773de39a68697ee5a895abfb603d.png)
+
+An iron sheet that has been burnt, giving it unique properties.<br>
+Special Ability - Sets the player on fire, when falling into water or becomes iron shee after 10 minutes.
+
+> **Iron Sheet**
+
+![](https://cdn.modrinth.com/data/cached_images/7c4ce8d8b3cbaab3061a7ef6c39de5e52b6f6464.png)
+
+A thin sheet of iron, used in various crafting recipes.
+
+> **Mud dog spawn egg**
+
+![](https://cdn.modrinth.com/data/cached_images/72510c060ae463eddeb4cf75dc3e98115e0b2f2a.png)
+
+A spawn egg for creating Mud Dogs.<br>
+Special Ability - Spawns a Mud Dog when used, useful for combat or as a companion.
+
+> **Dried Roots Staff**
+
+![](https://cdn.modrinth.com/data/cached_images/57fb412a22b9b9aa44001201f548bfae21d5f5e5.png)
+
+A staff made from dried roots, imbued with magical properties.<br>
+Properties - Attack damage of 8, attack speed of 1.2.<br>
+Special Ability - Can cast spells or perform magical attacks, with unique effects depending on the situation, have 5 modes.
+
+> **Dried Roots Sword**
+
+![](https://cdn.modrinth.com/data/cached_images/0a27c0a2c5dcb204777d09792a8a261618921a76.png)
+
+A sword crafted from dried roots, lightweight yet strong.<br>
+Properties - Attack damage of 8, attack speed of 1.6.<br>
+Special Ability - Fast attack speed and high damage, with additional effects such as strength.
