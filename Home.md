@@ -203,7 +203,48 @@ Can be found in structure chests. When used, it grants a random item.
 ![](https://i.imgur.com/d2VIkNs.png)
 
 This potion grants a random effect when consumed, including effects<br>
- from other mods. Currently, it cannot be obtained in survival mode.
+from other mods. Currently, it cannot be obtained in survival mode.
 
+> **White dust**
 
+![](https://i.imgur.com/Zb7ennM.png)
 
+can be obtained from white dust ore, used in crafts
+
+### **Blocks:**
+
+> **Dirt block**
+
+![](https://cdn.modrinth.com/data/cached_images/0509b2177e33e95a2bc6d074c90784af65043ae1.png)
+
+A block made from dirt, similar to the standard dirt block in Minecraft.<br>
+Special Ability - Can be used in various crafting recipes or for building.
+
+> **Dirt recycler**
+
+![](https://cdn.modrinth.com/data/cached_images/af0a8354f38aa0ec90916729e2accfd32f5af5ce.png)
+
+A special block that allows players to recycle dirt into other useful materials.<br>
+Special Ability - Converts dirt and related items into more valuable resources.<br>
+ Provides an - eco-friendly way to manage excess dirt
+
+> **Processing table**
+
+![](https://cdn.modrinth.com/data/cached_images/4b8050e260ccc228de5033f68d3c1bbb9f7d3688.png)
+
+A stone block used for processing various materials.<br>
+Special Ability - Functions as a crafting station for advanced recipes. Allows for <br>
+the processing of materials that cannot be crafted using a regular crafting table.
+
+> **Sieve**
+
+![](https://i.imgur.com/NdKvJfU.png)
+
+used to sсreening blocks to obtain more useful resources from them
+
+> **White dust ore**
+
+![](https://i.imgur.com/qbRT329.png)
+
+this ore appears at the end, white dust drops out of it,<br>
+ to get it you need a netherite pickaxe or better
