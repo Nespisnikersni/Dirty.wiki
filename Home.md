@@ -247,4 +247,21 @@ used to sсreening blocks to obtain more useful resources from them
 ![](https://i.imgur.com/qbRT329.png)
 
 this ore appears at the end, white dust drops out of it,<br>
- to get it you need a netherite pickaxe or better
+to get it you need a netherite pickaxe or better
+
+### **Mobs:**
+
+> **Guard**
+
+![](https://i.imgur.com/YGbDhLi.png)
+
+this mob attacks all other mobs except<br>
+animals and the owner can be spawned<br>
+with dried roots staff, lives 3 minutes
+
+> **Mud dog**
+
+![](https://i.imgur.com/vSuvH3I.png)
+
+a mob that can be trimmed and get<br>
+blocks appears in a mud swamp
